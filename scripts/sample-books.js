@@ -1,0 +1,35 @@
+/** Public domain classics. The covers are drawn for this store and served from client/public/covers. */
+const book = (slug, title, author, language, price, description) => ({
+  url: `/covers/${slug}.svg`, title, author, language, price, description,
+});
+
+export const sampleBooks = [
+  book('walden', 'Walden', 'Henry David Thoreau', 'English', 7.5,
+    'Thoreau moves into a cabin he built himself beside Walden Pond and stays for two years, two months and two days. He counts the cost of every nail, watches ants go to war, and asks how little a person needs in order to live well.'),
+  book('meditations', 'Meditations', 'Marcus Aurelius', 'English', 6,
+    'Private notes from a Roman emperor to himself, never meant for a reader. Short entries on patience, duty and keeping your temper, written at the edge of an empire and at the end of long days.'),
+  book('frankenstein', 'Frankenstein', 'Mary Shelley', 'English', 8.25,
+    'Victor Frankenstein builds a living creature and runs from it the same night. What follows is a pursuit across Europe and into the Arctic, told by the maker, the made and the sea captain who meets them both.'),
+  book('time-machine', 'The Time Machine', 'H. G. Wells', 'English', 5.5,
+    'An inventor returns late to his own dinner party, limping and dusty, and tells his guests he has been to the year 802,701. The short novel that gave time travel its machine.'),
+  book('die-verwandlung', 'Die Verwandlung', 'Franz Kafka', 'German', 6.75,
+    'Gregor Samsa wakes up as an enormous insect, and his first worry is that he will be late for work. Kafka’s strangest and most domestic story, in the original German.'),
+  book('godaan', 'गोदान', 'मुंशी प्रेमचंद', 'Hindi', 9,
+    'होरी की एक ही इच्छा है: अपने आँगन में एक गाय। प्रेमचंद का अंतिम पूर्ण उपन्यास, जिसमें किसान, महाजन और शहर एक ही कर्ज़ से बँधे हैं।'),
+  book('dracula', 'Dracula', 'Bram Stoker', 'English', 8.5,
+    'A young solicitor travels to Transylvania to settle a property sale. The rest is told in diaries, telegrams, ship’s logs and newspaper cuttings, as a small group works out what has followed him home.'),
+  book('tour-du-monde', 'Le Tour du monde en quatre-vingts jours', 'Jules Verne', 'French', 7.25,
+    'Phileas Fogg parie vingt mille livres qu’il fera le tour du monde en quatre-vingts jours. Paquebots, trains, un éléphant et un inspecteur obstiné : le roman d’aventures le plus ponctuel jamais écrit.'),
+  book('jane-eyre', 'Jane Eyre', 'Charlotte Brontë', 'English', 8,
+    'An orphan with a sharp mind becomes governess at Thornfield Hall, where the master is difficult and someone laughs behind a locked door on the third floor.'),
+  book('don-quijote', 'Don Quijote de la Mancha', 'Miguel de Cervantes', 'Spanish', 11.5,
+    'Un hidalgo de la Mancha lee tantos libros de caballerías que decide hacerse caballero andante. Con Sancho Panza a su lado, sale a deshacer agravios y encuentra molinos.'),
+  book('moby-dick', 'Moby-Dick', 'Herman Melville', 'English', 9.75,
+    'Ishmael goes to sea to cure a damp November in his soul and signs on with Captain Ahab, who is hunting one particular whale. Part adventure, part encyclopedia, wholly its own thing.'),
+  book('pride-and-prejudice', 'Pride and Prejudice', 'Jane Austen', 'English', 7,
+    'Elizabeth Bennet is quick to judge, Mr Darcy is slow to explain, and Mrs Bennet has five daughters to marry off. The first line is famous; the arguments are better.'),
+  book('gitanjali', 'Gitanjali', 'Rabindranath Tagore', 'English', 5.25,
+    'Song offerings: one hundred and three prose poems that Tagore translated from Bengali himself. They helped make him the first Nobel laureate in literature from Asia.'),
+  book('sherlock', 'The Adventures of Sherlock Holmes', 'Arthur Conan Doyle', 'English', 8.75,
+    'Twelve cases from Baker Street, among them a speckled band, a league for red-headed men and the one woman who outwitted Holmes.'),
+];
